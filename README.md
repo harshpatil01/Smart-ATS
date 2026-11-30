@@ -115,7 +115,11 @@ Personal project. I built the original Streamlit version myself. The 2026 rebuil
 
 ## What I learned
 
-_To be written by Harsh._
+- **A score you can't explain isn't worth much.** My first version asked an AI model for a match percentage. The same resume got a different number on every run, and I couldn't say why. Counting which of the job ad's skills a resume actually shows is less clever, but anyone can check it.
+- **Required and nice-to-have skills aren't equal.** Job ads usually split them into sections, so reading those sections and weighting required skills double made the score much closer to how I read an ad myself.
+- **Two versions of the same logic need a referee.** The scoring runs in Python and, for the web app, in TypeScript. A shared set of test cases that both must pass caught small differences, such as how a line counts as a heading.
+- **AI features need guardrails, not just prompts.** In testing, the AI tips once suggested a skill the resume didn't have. Telling the model "don't invent things" wasn't enough. I added a server-side check that removes those lines, plus usage limits and a fallback that works without AI.
+- **Working with AI tools.** I built the original app on my own. For this rebuild I used Claude to write most of the code and Lovable to generate the UI. My part was deciding what the tool should measure, what counts as honest output, and checking that the results made sense.
 
 ## License
 
