@@ -1,0 +1,20 @@
+Marketing Data Analyst
+Sample job ad written for this demo. Not a real vacancy.
+
+Responsibilities
+- Own weekly performance reporting for paid media campaigns
+- Write SQL against our BigQuery warehouse
+- Build dashboards in Looker Studio
+- Run A/B testing analysis and explain results to stakeholders
+- Keep data quality high and document data pipelines
+
+Requirements
+- SQL and Python (pandas)
+- Experience with Google Analytics (GA4)
+- Good understanding of ad KPIs such as CPM, CPC and CPA
+- Statistics knowledge
+
+Nice to have
+- dbt or other ETL tools
+- Machine learning basics
+- Experience with LLMs for automating reports

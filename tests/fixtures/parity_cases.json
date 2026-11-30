@@ -1,0 +1,1587 @@
+[
+  {
+    "name": "sample-resume-ad-ops vs ad-operations-specialist",
+    "resume": "ALEX MORGAN\nOperations & Data | Hamburg | alex.morgan@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nOperations professional with two years in digital advertising. I keep campaigns on track and replace manual checks with small automations.\n\nEXPERIENCE\nWorking Student, Digital Ad Operations – Example Media House, Hamburg (2024–2025)\n- Set up display and print campaigns for the sales team and checked creatives before launch\n- Ran daily pacing checks and raised delivery issues with account managers\n- Built Power Automate flows and SharePoint lists that created campaign tasks automatically\n- Prepared campaign reporting in Excel with pivot tables and shared it with stakeholders\n- Investigated discrepancies between booked and delivered impressions\n\nData Analyst Intern – Example Analytics GmbH (2023–2024)\n- Cleaned and analysed customer data in Python (pandas)\n- Built a customer segmentation model with k-means clustering\n- Created a Power BI dashboard for weekly KPIs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\nB.E. Electronics and Telecommunication (2020)\n\nSKILLS\nExcel, Power BI, Python, SQL, Power Automate, Power Apps, SharePoint, Microsoft 365\nLanguages: English (fluent), German (B1)\n",
+    "jd": "Ad Operations Specialist (m/f/d) – Hamburg\nSample job ad written for this demo. Not a real vacancy.\n\nAbout the role\nYou will set up, launch and monitor display, video and CTV campaigns for our sales team and make sure every campaign delivers on time and on budget.\n\nYour tasks\n- Ad trafficking and campaign setup in Google Ad Manager\n- Daily pacing checks and delivery monitoring, flagging underdelivery early\n- Creative QA and tracking tags (impression and click tracking)\n- Discrepancy checks between ad server and third-party reporting\n- Wrap reports at the end of each campaign for account managers\n- Keep our naming conventions consistent across all campaigns\n\nWhat you bring\n- 1-3 years in ad operations, media or a similar operations role\n- Solid Excel skills (pivot tables, lookups)\n- Understanding of ad KPIs such as impressions, CTR and viewability\n- Clear communication with stakeholders in sales and account management\n- Attention to detail and a structured way of troubleshooting\n- Fluent English\n\nNice to have\n- Experience with programmatic buying or DV360\n- SQL or Python for reporting\n- Power BI or another dashboard tool\n- Ideas for workflow automation (Power Automate or scripts)\n- German\n",
+    "expected": {
+      "score": 56,
+      "required_total": 18,
+      "required_matched": 9,
+      "preferred_total": 9,
+      "preferred_matched": 7,
+      "skills": [
+        {
+          "id": "ad-trafficking",
+          "label": "Ad trafficking",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Ad trafficking",
+          "resume_phrase": null
+        },
+        {
+          "id": "campaign-setup",
+          "label": "Campaign setup",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "campaign setup",
+          "resume_phrase": null
+        },
+        {
+          "id": "pacing",
+          "label": "Pacing & delivery monitoring",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "pacing",
+          "resume_phrase": "pacing"
+        },
+        {
+          "id": "gam",
+          "label": "Google Ad Manager",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Google Ad Manager",
+          "resume_phrase": null
+        },
+        {
+          "id": "dv360",
+          "label": "Display & Video 360",
+          "category": "adops",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "DV360",
+          "resume_phrase": null
+        },
+        {
+          "id": "programmatic",
+          "label": "Programmatic",
+          "category": "adops",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "programmatic",
+          "resume_phrase": null
+        },
+        {
+          "id": "ad-server",
+          "label": "Ad servers",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "ad server",
+          "resume_phrase": null
+        },
+        {
+          "id": "tracking-qa",
+          "label": "Tracking & creative QA",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Creative QA",
+          "resume_phrase": null
+        },
+        {
+          "id": "discrepancy",
+          "label": "Discrepancy checks",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Discrepancy",
+          "resume_phrase": "discrepancies"
+        },
+        {
+          "id": "wrap-reports",
+          "label": "Campaign wrap reports",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Wrap reports",
+          "resume_phrase": "campaign reporting"
+        },
+        {
+          "id": "naming-conventions",
+          "label": "Naming conventions",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "naming conventions",
+          "resume_phrase": null
+        },
+        {
+          "id": "ad-kpis",
+          "label": "Ad KPIs (CTR, CPM, viewability)",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "KPIs",
+          "resume_phrase": "impressions"
+        },
+        {
+          "id": "ctv",
+          "label": "CTV / video",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "CTV",
+          "resume_phrase": null
+        },
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "SQL",
+          "resume_phrase": "SQL"
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "Python",
+          "resume_phrase": "Python"
+        },
+        {
+          "id": "excel",
+          "label": "Excel",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Excel",
+          "resume_phrase": "Excel"
+        },
+        {
+          "id": "excel-advanced",
+          "label": "Advanced Excel (pivots, lookups)",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "pivot tables",
+          "resume_phrase": "pivot tables"
+        },
+        {
+          "id": "power-bi",
+          "label": "Power BI",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "Power BI",
+          "resume_phrase": "Power BI"
+        },
+        {
+          "id": "dashboards",
+          "label": "Dashboards",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "dashboard",
+          "resume_phrase": "dashboard"
+        },
+        {
+          "id": "reporting",
+          "label": "Reporting",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "reporting",
+          "resume_phrase": "reporting"
+        },
+        {
+          "id": "power-automate",
+          "label": "Power Automate",
+          "category": "automation",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "Power Automate",
+          "resume_phrase": "Power Automate"
+        },
+        {
+          "id": "workflow-automation",
+          "label": "Workflow automation",
+          "category": "automation",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "workflow automation",
+          "resume_phrase": "automations"
+        },
+        {
+          "id": "stakeholders",
+          "label": "Stakeholder communication",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "account managers",
+          "resume_phrase": "account managers"
+        },
+        {
+          "id": "troubleshooting",
+          "label": "Troubleshooting",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "troubleshooting",
+          "resume_phrase": null
+        },
+        {
+          "id": "attention-to-detail",
+          "label": "Attention to detail",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Attention to detail",
+          "resume_phrase": null
+        },
+        {
+          "id": "german",
+          "label": "German language",
+          "category": "ways",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "German",
+          "resume_phrase": "German"
+        },
+        {
+          "id": "english",
+          "label": "English language",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Fluent English",
+          "resume_phrase": "English"
+        }
+      ]
+    },
+    "expected_tips": [
+      "Ad trafficking: if you have done this, name it in the bullet for that role and say what you did.",
+      "Campaign setup: if you have done this, name it in the bullet for that role and say what you did.",
+      "Google Ad Manager: if you have done this, name it in the bullet for that role and say what you did.",
+      "Ad servers: if you have done this, name it in the bullet for that role and say what you did.",
+      "Tracking & creative QA: if you have done this, name it in the bullet for that role and say what you did."
+    ]
+  },
+  {
+    "name": "sample-resume-supply-chain vs ad-operations-specialist",
+    "resume": "SAM RIVERA\nSupply Chain Graduate | Berlin | sam.rivera@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nRecent supply chain graduate who likes turning planning data into clear decisions.\n\nEXPERIENCE\nSupply Chain Intern – Example Retail GmbH (2024)\n- Tracked supplier lead times and on-time delivery in Excel\n- Helped prepare demand forecasting inputs for the monthly planning meeting\n- Built a Tableau dashboard for inventory levels by warehouse\n\nPROJECTS\nInventory optimisation (university coursework)\n- Calculated safety stock and reorder points for 40 SKUs\n- Used linear programming in Python (PuLP) to minimise holding costs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\n\nSKILLS\nExcel (pivot tables, Power Query), Tableau, Python, SAP S/4HANA (coursework)\nLanguages: English (fluent), German (C1)\n",
+    "jd": "Ad Operations Specialist (m/f/d) – Hamburg\nSample job ad written for this demo. Not a real vacancy.\n\nAbout the role\nYou will set up, launch and monitor display, video and CTV campaigns for our sales team and make sure every campaign delivers on time and on budget.\n\nYour tasks\n- Ad trafficking and campaign setup in Google Ad Manager\n- Daily pacing checks and delivery monitoring, flagging underdelivery early\n- Creative QA and tracking tags (impression and click tracking)\n- Discrepancy checks between ad server and third-party reporting\n- Wrap reports at the end of each campaign for account managers\n- Keep our naming conventions consistent across all campaigns\n\nWhat you bring\n- 1-3 years in ad operations, media or a similar operations role\n- Solid Excel skills (pivot tables, lookups)\n- Understanding of ad KPIs such as impressions, CTR and viewability\n- Clear communication with stakeholders in sales and account management\n- Attention to detail and a structured way of troubleshooting\n- Fluent English\n\nNice to have\n- Experience with programmatic buying or DV360\n- SQL or Python for reporting\n- Power BI or another dashboard tool\n- Ideas for workflow automation (Power Automate or scripts)\n- German\n",
+    "expected": {
+      "score": 20,
+      "required_total": 18,
+      "required_matched": 3,
+      "preferred_total": 9,
+      "preferred_matched": 3,
+      "skills": [
+        {
+          "id": "ad-trafficking",
+          "label": "Ad trafficking",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Ad trafficking",
+          "resume_phrase": null
+        },
+        {
+          "id": "campaign-setup",
+          "label": "Campaign setup",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "campaign setup",
+          "resume_phrase": null
+        },
+        {
+          "id": "pacing",
+          "label": "Pacing & delivery monitoring",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "pacing",
+          "resume_phrase": null
+        },
+        {
+          "id": "gam",
+          "label": "Google Ad Manager",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Google Ad Manager",
+          "resume_phrase": null
+        },
+        {
+          "id": "dv360",
+          "label": "Display & Video 360",
+          "category": "adops",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "DV360",
+          "resume_phrase": null
+        },
+        {
+          "id": "programmatic",
+          "label": "Programmatic",
+          "category": "adops",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "programmatic",
+          "resume_phrase": null
+        },
+        {
+          "id": "ad-server",
+          "label": "Ad servers",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "ad server",
+          "resume_phrase": null
+        },
+        {
+          "id": "tracking-qa",
+          "label": "Tracking & creative QA",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Creative QA",
+          "resume_phrase": null
+        },
+        {
+          "id": "discrepancy",
+          "label": "Discrepancy checks",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Discrepancy",
+          "resume_phrase": null
+        },
+        {
+          "id": "wrap-reports",
+          "label": "Campaign wrap reports",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Wrap reports",
+          "resume_phrase": null
+        },
+        {
+          "id": "naming-conventions",
+          "label": "Naming conventions",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "naming conventions",
+          "resume_phrase": null
+        },
+        {
+          "id": "ad-kpis",
+          "label": "Ad KPIs (CTR, CPM, viewability)",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "KPIs",
+          "resume_phrase": null
+        },
+        {
+          "id": "ctv",
+          "label": "CTV / video",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "CTV",
+          "resume_phrase": null
+        },
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "SQL",
+          "resume_phrase": null
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "Python",
+          "resume_phrase": "Python"
+        },
+        {
+          "id": "excel",
+          "label": "Excel",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Excel",
+          "resume_phrase": "Excel"
+        },
+        {
+          "id": "excel-advanced",
+          "label": "Advanced Excel (pivots, lookups)",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "pivot tables",
+          "resume_phrase": "pivot tables"
+        },
+        {
+          "id": "power-bi",
+          "label": "Power BI",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "Power BI",
+          "resume_phrase": null
+        },
+        {
+          "id": "dashboards",
+          "label": "Dashboards",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "dashboard",
+          "resume_phrase": "dashboard"
+        },
+        {
+          "id": "reporting",
+          "label": "Reporting",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "reporting",
+          "resume_phrase": null
+        },
+        {
+          "id": "power-automate",
+          "label": "Power Automate",
+          "category": "automation",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "Power Automate",
+          "resume_phrase": null
+        },
+        {
+          "id": "workflow-automation",
+          "label": "Workflow automation",
+          "category": "automation",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "workflow automation",
+          "resume_phrase": null
+        },
+        {
+          "id": "stakeholders",
+          "label": "Stakeholder communication",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "account managers",
+          "resume_phrase": null
+        },
+        {
+          "id": "troubleshooting",
+          "label": "Troubleshooting",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "troubleshooting",
+          "resume_phrase": null
+        },
+        {
+          "id": "attention-to-detail",
+          "label": "Attention to detail",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Attention to detail",
+          "resume_phrase": null
+        },
+        {
+          "id": "german",
+          "label": "German language",
+          "category": "ways",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "German",
+          "resume_phrase": "German"
+        },
+        {
+          "id": "english",
+          "label": "English language",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Fluent English",
+          "resume_phrase": "English"
+        }
+      ]
+    },
+    "expected_tips": [
+      "Ad trafficking: if you have done this, name it in the bullet for that role and say what you did.",
+      "Campaign setup: if you have done this, name it in the bullet for that role and say what you did.",
+      "Pacing & delivery monitoring: if you have done this, name it in the bullet for that role and say what you did.",
+      "Google Ad Manager: if you have done this, name it in the bullet for that role and say what you did.",
+      "Ad servers: if you have done this, name it in the bullet for that role and say what you did."
+    ]
+  },
+  {
+    "name": "sample-resume-ad-ops vs junior-supply-chain-analyst",
+    "resume": "ALEX MORGAN\nOperations & Data | Hamburg | alex.morgan@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nOperations professional with two years in digital advertising. I keep campaigns on track and replace manual checks with small automations.\n\nEXPERIENCE\nWorking Student, Digital Ad Operations – Example Media House, Hamburg (2024–2025)\n- Set up display and print campaigns for the sales team and checked creatives before launch\n- Ran daily pacing checks and raised delivery issues with account managers\n- Built Power Automate flows and SharePoint lists that created campaign tasks automatically\n- Prepared campaign reporting in Excel with pivot tables and shared it with stakeholders\n- Investigated discrepancies between booked and delivered impressions\n\nData Analyst Intern – Example Analytics GmbH (2023–2024)\n- Cleaned and analysed customer data in Python (pandas)\n- Built a customer segmentation model with k-means clustering\n- Created a Power BI dashboard for weekly KPIs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\nB.E. Electronics and Telecommunication (2020)\n\nSKILLS\nExcel, Power BI, Python, SQL, Power Automate, Power Apps, SharePoint, Microsoft 365\nLanguages: English (fluent), German (B1)\n",
+    "jd": "Junior Supply Chain Analyst (m/f/d)\nSample job ad written for this demo. Not a real vacancy.\n\nAbout the role\nJoin our planning team and turn supply chain data into decisions on stock, suppliers and service levels.\n\nYour tasks\n- Support demand forecasting and track forecast accuracy (MAPE)\n- Analyse inventory levels and calculate safety stock and reorder points\n- Monitor supplier performance and lead times\n- Build and maintain dashboards for OTIF and fill rate\n- Prepare data for the monthly S&OP meeting\n\nRequirements\n- Degree in supply chain management, logistics, industrial engineering or similar\n- Strong Excel (pivot tables, Power Query)\n- Experience with Power BI or Tableau\n- Working knowledge of SQL\n- Analytical mindset and attention to detail\n- Fluent English\n\nPreferred\n- SAP S/4HANA or another ERP system\n- Python for data analysis\n- Basic optimisation or linear programming\n- Lean or continuous improvement experience\n- German\n",
+    "expected": {
+      "score": 45,
+      "required_total": 17,
+      "required_matched": 8,
+      "preferred_total": 6,
+      "preferred_matched": 2,
+      "skills": [
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "SQL",
+          "resume_phrase": "SQL"
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "Python",
+          "resume_phrase": "Python"
+        },
+        {
+          "id": "excel",
+          "label": "Excel",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Excel",
+          "resume_phrase": "Excel"
+        },
+        {
+          "id": "excel-advanced",
+          "label": "Advanced Excel (pivots, lookups)",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "pivot tables",
+          "resume_phrase": "pivot tables"
+        },
+        {
+          "id": "power-bi",
+          "label": "Power BI",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Power BI",
+          "resume_phrase": "Power BI"
+        },
+        {
+          "id": "tableau",
+          "label": "Tableau",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Tableau",
+          "resume_phrase": null
+        },
+        {
+          "id": "dashboards",
+          "label": "Dashboards",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "dashboards",
+          "resume_phrase": "dashboard"
+        },
+        {
+          "id": "data-analysis",
+          "label": "Data analysis",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Analytical",
+          "resume_phrase": "Analytics"
+        },
+        {
+          "id": "demand-forecasting",
+          "label": "Demand forecasting",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "demand forecasting",
+          "resume_phrase": null
+        },
+        {
+          "id": "inventory",
+          "label": "Inventory management",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "inventory",
+          "resume_phrase": null
+        },
+        {
+          "id": "safety-stock",
+          "label": "Safety stock & reorder points",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "safety stock",
+          "resume_phrase": null
+        },
+        {
+          "id": "supplier-management",
+          "label": "Supplier management",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "supplier performance",
+          "resume_phrase": null
+        },
+        {
+          "id": "logistics",
+          "label": "Logistics & transport",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "logistics",
+          "resume_phrase": null
+        },
+        {
+          "id": "sop",
+          "label": "S&OP",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "S&OP",
+          "resume_phrase": null
+        },
+        {
+          "id": "linear-programming",
+          "label": "Optimisation / linear programming",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "optimisation",
+          "resume_phrase": null
+        },
+        {
+          "id": "erp",
+          "label": "ERP systems",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "ERP system",
+          "resume_phrase": null
+        },
+        {
+          "id": "sap",
+          "label": "SAP",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "SAP S/4HANA",
+          "resume_phrase": null
+        },
+        {
+          "id": "supply-kpis",
+          "label": "Supply chain KPIs (OTIF, fill rate)",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "service levels",
+          "resume_phrase": null
+        },
+        {
+          "id": "lean",
+          "label": "Lean / Six Sigma",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "Lean",
+          "resume_phrase": null
+        },
+        {
+          "id": "supply-chain",
+          "label": "Supply chain management",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Supply Chain",
+          "resume_phrase": "Supply Chain Management"
+        },
+        {
+          "id": "attention-to-detail",
+          "label": "Attention to detail",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "accuracy",
+          "resume_phrase": null
+        },
+        {
+          "id": "german",
+          "label": "German language",
+          "category": "ways",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "German",
+          "resume_phrase": "German"
+        },
+        {
+          "id": "english",
+          "label": "English language",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Fluent English",
+          "resume_phrase": "English"
+        }
+      ]
+    },
+    "expected_tips": [
+      "Tableau: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Demand forecasting: if it came up in your studies or work, mention the project or course where you used it.",
+      "Inventory management: if it came up in your studies or work, mention the project or course where you used it.",
+      "Safety stock & reorder points: if it came up in your studies or work, mention the project or course where you used it.",
+      "Supplier management: if it came up in your studies or work, mention the project or course where you used it."
+    ]
+  },
+  {
+    "name": "sample-resume-supply-chain vs junior-supply-chain-analyst",
+    "resume": "SAM RIVERA\nSupply Chain Graduate | Berlin | sam.rivera@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nRecent supply chain graduate who likes turning planning data into clear decisions.\n\nEXPERIENCE\nSupply Chain Intern – Example Retail GmbH (2024)\n- Tracked supplier lead times and on-time delivery in Excel\n- Helped prepare demand forecasting inputs for the monthly planning meeting\n- Built a Tableau dashboard for inventory levels by warehouse\n\nPROJECTS\nInventory optimisation (university coursework)\n- Calculated safety stock and reorder points for 40 SKUs\n- Used linear programming in Python (PuLP) to minimise holding costs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\n\nSKILLS\nExcel (pivot tables, Power Query), Tableau, Python, SAP S/4HANA (coursework)\nLanguages: English (fluent), German (C1)\n",
+    "jd": "Junior Supply Chain Analyst (m/f/d)\nSample job ad written for this demo. Not a real vacancy.\n\nAbout the role\nJoin our planning team and turn supply chain data into decisions on stock, suppliers and service levels.\n\nYour tasks\n- Support demand forecasting and track forecast accuracy (MAPE)\n- Analyse inventory levels and calculate safety stock and reorder points\n- Monitor supplier performance and lead times\n- Build and maintain dashboards for OTIF and fill rate\n- Prepare data for the monthly S&OP meeting\n\nRequirements\n- Degree in supply chain management, logistics, industrial engineering or similar\n- Strong Excel (pivot tables, Power Query)\n- Experience with Power BI or Tableau\n- Working knowledge of SQL\n- Analytical mindset and attention to detail\n- Fluent English\n\nPreferred\n- SAP S/4HANA or another ERP system\n- Python for data analysis\n- Basic optimisation or linear programming\n- Lean or continuous improvement experience\n- German\n",
+    "expected": {
+      "score": 65,
+      "required_total": 17,
+      "required_matched": 11,
+      "preferred_total": 6,
+      "preferred_matched": 4,
+      "skills": [
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "SQL",
+          "resume_phrase": null
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "Python",
+          "resume_phrase": "Python"
+        },
+        {
+          "id": "excel",
+          "label": "Excel",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Excel",
+          "resume_phrase": "Excel"
+        },
+        {
+          "id": "excel-advanced",
+          "label": "Advanced Excel (pivots, lookups)",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "pivot tables",
+          "resume_phrase": "pivot tables"
+        },
+        {
+          "id": "power-bi",
+          "label": "Power BI",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Power BI",
+          "resume_phrase": null
+        },
+        {
+          "id": "tableau",
+          "label": "Tableau",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Tableau",
+          "resume_phrase": "Tableau"
+        },
+        {
+          "id": "dashboards",
+          "label": "Dashboards",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "dashboards",
+          "resume_phrase": "dashboard"
+        },
+        {
+          "id": "data-analysis",
+          "label": "Data analysis",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Analytical",
+          "resume_phrase": null
+        },
+        {
+          "id": "demand-forecasting",
+          "label": "Demand forecasting",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "demand forecasting",
+          "resume_phrase": "demand forecasting"
+        },
+        {
+          "id": "inventory",
+          "label": "Inventory management",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "inventory",
+          "resume_phrase": "inventory"
+        },
+        {
+          "id": "safety-stock",
+          "label": "Safety stock & reorder points",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "safety stock",
+          "resume_phrase": "safety stock"
+        },
+        {
+          "id": "supplier-management",
+          "label": "Supplier management",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "supplier performance",
+          "resume_phrase": "lead times"
+        },
+        {
+          "id": "logistics",
+          "label": "Logistics & transport",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "logistics",
+          "resume_phrase": null
+        },
+        {
+          "id": "sop",
+          "label": "S&OP",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "S&OP",
+          "resume_phrase": null
+        },
+        {
+          "id": "linear-programming",
+          "label": "Optimisation / linear programming",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "optimisation",
+          "resume_phrase": "optimisation"
+        },
+        {
+          "id": "erp",
+          "label": "ERP systems",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "ERP system",
+          "resume_phrase": null
+        },
+        {
+          "id": "sap",
+          "label": "SAP",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "SAP S/4HANA",
+          "resume_phrase": "SAP S/4HANA"
+        },
+        {
+          "id": "supply-kpis",
+          "label": "Supply chain KPIs (OTIF, fill rate)",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "service levels",
+          "resume_phrase": "on-time delivery"
+        },
+        {
+          "id": "lean",
+          "label": "Lean / Six Sigma",
+          "category": "supply",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "Lean",
+          "resume_phrase": null
+        },
+        {
+          "id": "supply-chain",
+          "label": "Supply chain management",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Supply Chain",
+          "resume_phrase": "Supply Chain"
+        },
+        {
+          "id": "attention-to-detail",
+          "label": "Attention to detail",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "accuracy",
+          "resume_phrase": null
+        },
+        {
+          "id": "german",
+          "label": "German language",
+          "category": "ways",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "German",
+          "resume_phrase": "German"
+        },
+        {
+          "id": "english",
+          "label": "English language",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Fluent English",
+          "resume_phrase": "English"
+        }
+      ]
+    },
+    "expected_tips": [
+      "SQL: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Power BI: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Data analysis: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Logistics & transport: if it came up in your studies or work, mention the project or course where you used it.",
+      "S&OP: if it came up in your studies or work, mention the project or course where you used it."
+    ]
+  },
+  {
+    "name": "sample-resume-ad-ops vs marketing-data-analyst",
+    "resume": "ALEX MORGAN\nOperations & Data | Hamburg | alex.morgan@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nOperations professional with two years in digital advertising. I keep campaigns on track and replace manual checks with small automations.\n\nEXPERIENCE\nWorking Student, Digital Ad Operations – Example Media House, Hamburg (2024–2025)\n- Set up display and print campaigns for the sales team and checked creatives before launch\n- Ran daily pacing checks and raised delivery issues with account managers\n- Built Power Automate flows and SharePoint lists that created campaign tasks automatically\n- Prepared campaign reporting in Excel with pivot tables and shared it with stakeholders\n- Investigated discrepancies between booked and delivered impressions\n\nData Analyst Intern – Example Analytics GmbH (2023–2024)\n- Cleaned and analysed customer data in Python (pandas)\n- Built a customer segmentation model with k-means clustering\n- Created a Power BI dashboard for weekly KPIs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\nB.E. Electronics and Telecommunication (2020)\n\nSKILLS\nExcel, Power BI, Python, SQL, Power Automate, Power Apps, SharePoint, Microsoft 365\nLanguages: English (fluent), German (B1)\n",
+    "jd": "Marketing Data Analyst\nSample job ad written for this demo. Not a real vacancy.\n\nResponsibilities\n- Own weekly performance reporting for paid media campaigns\n- Write SQL against our BigQuery warehouse\n- Build dashboards in Looker Studio\n- Run A/B testing analysis and explain results to stakeholders\n- Keep data quality high and document data pipelines\n\nRequirements\n- SQL and Python (pandas)\n- Experience with Google Analytics (GA4)\n- Good understanding of ad KPIs such as CPM, CPC and CPA\n- Statistics knowledge\n\nNice to have\n- dbt or other ETL tools\n- Machine learning basics\n- Experience with LLMs for automating reports\n",
+    "expected": {
+      "score": 52,
+      "required_total": 15,
+      "required_matched": 8,
+      "preferred_total": 3,
+      "preferred_matched": 1,
+      "skills": [
+        {
+          "id": "ad-kpis",
+          "label": "Ad KPIs (CTR, CPM, viewability)",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "KPIs",
+          "resume_phrase": "impressions"
+        },
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "SQL",
+          "resume_phrase": "SQL"
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Python",
+          "resume_phrase": "Python"
+        },
+        {
+          "id": "pandas",
+          "label": "pandas",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "pandas",
+          "resume_phrase": "pandas"
+        },
+        {
+          "id": "looker",
+          "label": "Looker / Looker Studio",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Looker Studio",
+          "resume_phrase": null
+        },
+        {
+          "id": "dashboards",
+          "label": "Dashboards",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "dashboards",
+          "resume_phrase": "dashboard"
+        },
+        {
+          "id": "reporting",
+          "label": "Reporting",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "reporting",
+          "resume_phrase": "reporting"
+        },
+        {
+          "id": "data-analysis",
+          "label": "Data analysis",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Analytics",
+          "resume_phrase": "Analytics"
+        },
+        {
+          "id": "data-cleaning",
+          "label": "Data cleaning & quality",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "data quality",
+          "resume_phrase": null
+        },
+        {
+          "id": "statistics",
+          "label": "Statistics",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "A/B testing",
+          "resume_phrase": null
+        },
+        {
+          "id": "etl",
+          "label": "ETL / data pipelines",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "data pipelines",
+          "resume_phrase": null
+        },
+        {
+          "id": "bigquery",
+          "label": "BigQuery",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "BigQuery",
+          "resume_phrase": null
+        },
+        {
+          "id": "google-analytics",
+          "label": "Google Analytics",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Google Analytics",
+          "resume_phrase": null
+        },
+        {
+          "id": "workflow-automation",
+          "label": "Workflow automation",
+          "category": "automation",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "automating",
+          "resume_phrase": "automations"
+        },
+        {
+          "id": "machine-learning",
+          "label": "Machine learning",
+          "category": "ai",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "Machine learning",
+          "resume_phrase": null
+        },
+        {
+          "id": "llm",
+          "label": "LLMs / generative AI",
+          "category": "ai",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "LLMs",
+          "resume_phrase": null
+        },
+        {
+          "id": "warehousing",
+          "label": "Warehousing",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "warehouse",
+          "resume_phrase": null
+        },
+        {
+          "id": "stakeholders",
+          "label": "Stakeholder communication",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "stakeholders",
+          "resume_phrase": "account managers"
+        }
+      ]
+    },
+    "expected_tips": [
+      "Looker / Looker Studio: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Data cleaning & quality: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Statistics: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "ETL / data pipelines: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "BigQuery: if you have used it, add it to your skills line and to one bullet that shows a result."
+    ]
+  },
+  {
+    "name": "sample-resume-supply-chain vs marketing-data-analyst",
+    "resume": "SAM RIVERA\nSupply Chain Graduate | Berlin | sam.rivera@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nRecent supply chain graduate who likes turning planning data into clear decisions.\n\nEXPERIENCE\nSupply Chain Intern – Example Retail GmbH (2024)\n- Tracked supplier lead times and on-time delivery in Excel\n- Helped prepare demand forecasting inputs for the monthly planning meeting\n- Built a Tableau dashboard for inventory levels by warehouse\n\nPROJECTS\nInventory optimisation (university coursework)\n- Calculated safety stock and reorder points for 40 SKUs\n- Used linear programming in Python (PuLP) to minimise holding costs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\n\nSKILLS\nExcel (pivot tables, Power Query), Tableau, Python, SAP S/4HANA (coursework)\nLanguages: English (fluent), German (C1)\n",
+    "jd": "Marketing Data Analyst\nSample job ad written for this demo. Not a real vacancy.\n\nResponsibilities\n- Own weekly performance reporting for paid media campaigns\n- Write SQL against our BigQuery warehouse\n- Build dashboards in Looker Studio\n- Run A/B testing analysis and explain results to stakeholders\n- Keep data quality high and document data pipelines\n\nRequirements\n- SQL and Python (pandas)\n- Experience with Google Analytics (GA4)\n- Good understanding of ad KPIs such as CPM, CPC and CPA\n- Statistics knowledge\n\nNice to have\n- dbt or other ETL tools\n- Machine learning basics\n- Experience with LLMs for automating reports\n",
+    "expected": {
+      "score": 18,
+      "required_total": 15,
+      "required_matched": 3,
+      "preferred_total": 3,
+      "preferred_matched": 0,
+      "skills": [
+        {
+          "id": "ad-kpis",
+          "label": "Ad KPIs (CTR, CPM, viewability)",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "KPIs",
+          "resume_phrase": null
+        },
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "SQL",
+          "resume_phrase": null
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Python",
+          "resume_phrase": "Python"
+        },
+        {
+          "id": "pandas",
+          "label": "pandas",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "pandas",
+          "resume_phrase": null
+        },
+        {
+          "id": "looker",
+          "label": "Looker / Looker Studio",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Looker Studio",
+          "resume_phrase": null
+        },
+        {
+          "id": "dashboards",
+          "label": "Dashboards",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "dashboards",
+          "resume_phrase": "dashboard"
+        },
+        {
+          "id": "reporting",
+          "label": "Reporting",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "reporting",
+          "resume_phrase": null
+        },
+        {
+          "id": "data-analysis",
+          "label": "Data analysis",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Analytics",
+          "resume_phrase": null
+        },
+        {
+          "id": "data-cleaning",
+          "label": "Data cleaning & quality",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "data quality",
+          "resume_phrase": null
+        },
+        {
+          "id": "statistics",
+          "label": "Statistics",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "A/B testing",
+          "resume_phrase": null
+        },
+        {
+          "id": "etl",
+          "label": "ETL / data pipelines",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "data pipelines",
+          "resume_phrase": null
+        },
+        {
+          "id": "bigquery",
+          "label": "BigQuery",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "BigQuery",
+          "resume_phrase": null
+        },
+        {
+          "id": "google-analytics",
+          "label": "Google Analytics",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Google Analytics",
+          "resume_phrase": null
+        },
+        {
+          "id": "workflow-automation",
+          "label": "Workflow automation",
+          "category": "automation",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "automating",
+          "resume_phrase": null
+        },
+        {
+          "id": "machine-learning",
+          "label": "Machine learning",
+          "category": "ai",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "Machine learning",
+          "resume_phrase": null
+        },
+        {
+          "id": "llm",
+          "label": "LLMs / generative AI",
+          "category": "ai",
+          "importance": "preferred",
+          "in_resume": false,
+          "jd_phrase": "LLMs",
+          "resume_phrase": null
+        },
+        {
+          "id": "warehousing",
+          "label": "Warehousing",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "warehouse",
+          "resume_phrase": "warehouse"
+        },
+        {
+          "id": "stakeholders",
+          "label": "Stakeholder communication",
+          "category": "ways",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "stakeholders",
+          "resume_phrase": null
+        }
+      ]
+    },
+    "expected_tips": [
+      "Ad KPIs (CTR, CPM, viewability): if you have done this, name it in the bullet for that role and say what you did.",
+      "SQL: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "pandas: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Looker / Looker Studio: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Reporting: if you have used it, add it to your skills line and to one bullet that shows a result."
+    ]
+  },
+  {
+    "name": "no known skills in job ad",
+    "resume": "Python, SQL",
+    "jd": "We are looking for a friendly person to join us.",
+    "expected": {
+      "score": null,
+      "required_total": 0,
+      "required_matched": 0,
+      "preferred_total": 0,
+      "preferred_matched": 0,
+      "skills": []
+    },
+    "expected_tips": []
+  },
+  {
+    "name": "empty resume",
+    "resume": "",
+    "jd": "Requirements\n- SQL\n- Power BI",
+    "expected": {
+      "score": 0,
+      "required_total": 2,
+      "required_matched": 0,
+      "preferred_total": 0,
+      "preferred_matched": 0,
+      "skills": [
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "SQL",
+          "resume_phrase": null
+        },
+        {
+          "id": "power-bi",
+          "label": "Power BI",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Power BI",
+          "resume_phrase": null
+        }
+      ]
+    },
+    "expected_tips": [
+      "SQL: if you have used it, add it to your skills line and to one bullet that shows a result.",
+      "Power BI: if you have used it, add it to your skills line and to one bullet that shows a result."
+    ]
+  },
+  {
+    "name": "inline nice-to-have line",
+    "resume": "Python",
+    "jd": "Requirements\n- Excel\n- Python is a plus",
+    "expected": {
+      "score": 33,
+      "required_total": 1,
+      "required_matched": 0,
+      "preferred_total": 1,
+      "preferred_matched": 1,
+      "skills": [
+        {
+          "id": "python",
+          "label": "Python",
+          "category": "data",
+          "importance": "preferred",
+          "in_resume": true,
+          "jd_phrase": "Python",
+          "resume_phrase": "Python"
+        },
+        {
+          "id": "excel",
+          "label": "Excel",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Excel",
+          "resume_phrase": null
+        }
+      ]
+    },
+    "expected_tips": [
+      "Excel: if you have used it, add it to your skills line and to one bullet that shows a result."
+    ]
+  },
+  {
+    "name": "required beats preferred",
+    "resume": "SQL",
+    "jd": "Nice to have\n- SQL\nRequirements\n- SQL and Excel",
+    "expected": {
+      "score": 50,
+      "required_total": 2,
+      "required_matched": 1,
+      "preferred_total": 0,
+      "preferred_matched": 0,
+      "skills": [
+        {
+          "id": "sql",
+          "label": "SQL",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "SQL",
+          "resume_phrase": "SQL"
+        },
+        {
+          "id": "excel",
+          "label": "Excel",
+          "category": "data",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Excel",
+          "resume_phrase": null
+        }
+      ]
+    },
+    "expected_tips": [
+      "Excel: if you have used it, add it to your skills line and to one bullet that shows a result."
+    ]
+  },
+  {
+    "name": "punctuation and plural variants",
+    "resume": "Built POWER-BI dashboard; SAP S/4HANA user",
+    "jd": "Requirements\n- Power BI dashboards\n- SAP S/4HANA",
+    "expected": {
+      "score": 100,
+      "required_total": 3,
+      "required_matched": 3,
+      "preferred_total": 0,
+      "preferred_matched": 0,
+      "skills": [
+        {
+          "id": "power-bi",
+          "label": "Power BI",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Power BI",
+          "resume_phrase": "POWER-BI"
+        },
+        {
+          "id": "dashboards",
+          "label": "Dashboards",
+          "category": "data",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "dashboards",
+          "resume_phrase": "dashboard"
+        },
+        {
+          "id": "sap",
+          "label": "SAP",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "SAP S/4HANA",
+          "resume_phrase": "SAP S/4HANA"
+        }
+      ]
+    },
+    "expected_tips": [
+      "Every skill the job ad names is already in your resume. Check that the strongest ones appear in your most recent role."
+    ]
+  },
+  {
+    "name": "no partial-word matches",
+    "resume": "Sapphire project, clean data",
+    "jd": "Requirements\n- SAP\n- Lean",
+    "expected": {
+      "score": 0,
+      "required_total": 2,
+      "required_matched": 0,
+      "preferred_total": 0,
+      "preferred_matched": 0,
+      "skills": [
+        {
+          "id": "sap",
+          "label": "SAP",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "SAP",
+          "resume_phrase": null
+        },
+        {
+          "id": "lean",
+          "label": "Lean / Six Sigma",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": false,
+          "jd_phrase": "Lean",
+          "resume_phrase": null
+        }
+      ]
+    },
+    "expected_tips": [
+      "SAP: if it came up in your studies or work, mention the project or course where you used it.",
+      "Lean / Six Sigma: if it came up in your studies or work, mention the project or course where you used it."
+    ]
+  },
+  {
+    "name": "symbols in skill names",
+    "resume": "Prepared S&OP decks and trafficked in GAM",
+    "jd": "Must have\n- S&OP\n- Google Ad Manager (GAM)",
+    "expected": {
+      "score": 100,
+      "required_total": 2,
+      "required_matched": 2,
+      "preferred_total": 0,
+      "preferred_matched": 0,
+      "skills": [
+        {
+          "id": "gam",
+          "label": "Google Ad Manager",
+          "category": "adops",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "Google Ad Manager",
+          "resume_phrase": "GAM"
+        },
+        {
+          "id": "sop",
+          "label": "S&OP",
+          "category": "supply",
+          "importance": "required",
+          "in_resume": true,
+          "jd_phrase": "S&OP",
+          "resume_phrase": "S&OP"
+        }
+      ]
+    },
+    "expected_tips": [
+      "Every skill the job ad names is already in your resume. Check that the strongest ones appear in your most recent role."
+    ]
+  }
+]

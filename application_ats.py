@@ -1,140 +1,101 @@
-import streamlit as st  # Import Streamlit for web interface
-from openai import OpenAI  # OpenAI Python SDK (v1+)
-import os  # Import os for environment variable access
-import PyPDF2 as pdf  # Import PyPDF2 for PDF text extraction
-import docx  # Import python-docx for DOCX text extraction
-from dotenv import load_dotenv  # Import load_dotenv to load environment variables from .env file
-import json  # Import json for handling JSON data
+"""Smart ATS: local Streamlit version.
 
-# Load environment variables from a .env file
-load_dotenv()
+Scores a resume against a job description with the keyword-coverage engine in
+ats/engine.py. No API key is needed. If OPENAI_API_KEY is set, you can also ask
+an OpenAI model for rewrite tips based on the gaps the engine found.
 
-# Create the OpenAI client. It reads the key from the OPENAI_API_KEY environment variable.
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-
-# Model used for the analysis. Override it with the OPENAI_MODEL environment variable if you like.
-MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
-
-# Styling
-def local_css(file_name):
-    with open(file_name) as f:
-        st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)  # Load and apply local CSS file
-
-# This file should contain your CSS
-local_css("style.css")
-
-def get_gpt_response(input_text):
-    """
-    Sends the prompt to the OpenAI model and returns its reply.
-
-    Parameters:
-        input_text (str): The input prompt to send to the GPT-4 model.
-
-    Returns:
-        str: The text response from the model.
-    """
-    response = client.chat.completions.create(
-        model=MODEL,
-        response_format={"type": "json_object"},  # Ask for valid JSON so json.loads() below works
-        messages=[
-            {"role": "system", "content": "You are a helpful assistant."},  # System message to set the assistant's behavior
-            {"role": "user", "content": input_text}  # User message containing the input text
-        ],
-        max_tokens=500,  # Adjust based on the expected length of response
-        temperature=0.7  # Adjust creativity level
-    )
-    return response.choices[0].message.content.strip()  # Return the generated response
-
-def input_pdf_text(uploaded_file):
-    """
-    Extracts text from a PDF file.
-
-    Parameters:
-        uploaded_file (UploadedFile): The uploaded PDF file.
-
-    Returns:
-        str: The extracted text from the PDF.
-    """
-    reader = pdf.PdfReader(uploaded_file)  # Create a PDF reader object
-    text = ""
-    for page in range(len(reader.pages)):
-        page = reader.pages[page]  # Get each page
-        text += str(page.extract_text())  # Extract text from each page
-    return text
-
-def input_docx_text(uploaded_file):
-    """
-    Extracts text from a DOCX file.
-
-    Parameters:
-        uploaded_file (UploadedFile): The uploaded DOCX file.
-
-    Returns:
-        str: The extracted text from the DOCX.
-    """
-    doc = docx.Document(uploaded_file)  # Create a DOCX document object
-    text = "\n".join([paragraph.text for paragraph in doc.paragraphs])  # Extract text from each paragraph
-    return text
-
-def format_response(response):
-    """
-    Formats the response into a more presentable structure.
-
-    Parameters:
-        response (str): The raw JSON response from the model.
-
-    Returns:
-        str: The formatted response.
-    """
-    response_dict = json.loads(response)  # Parse the response JSON
-    formatted_response = (
-        f"**Job Description Match:** {response_dict['JD Match']}\n\n"  # Format JD Match
-        f"**Missing Keywords:**\n- " + "\n- ".join(response_dict['MissingKeywords']) + "\n\n"  # Format missing keywords
-        f"**Profile Summary:**\n{response_dict['Profile Summary']}"  # Format profile summary
-    )
-    return formatted_response
-
-# Prompt Template
-input_prompt = """
-Hey Act Like a skilled or very experienced ATS (Application Tracking System)
-with a deep understanding of tech field, software engineering, data science, data analyst
-and big data engineer. Your task is to evaluate the resume based on the given job description.
-You must consider the job market is very competitive and you should provide 
-best assistance for improving the resumes. Assign the percentage Matching based 
-on JD and
-the missing keywords with high accuracy. Provide a comprehensive list of missing keywords.
-resume:{text}
-description:{jd}
-
-Return only valid JSON with this structure:
-{{"JD Match": "85%", "MissingKeywords": ["keyword1", "keyword2"], "Profile Summary": "..."}}
+Run: streamlit run application_ats.py
 """
 
-# Streamlit app interface
-st.title("Smart ATS")  # Set the title of the app
-st.text("Improve Your Resume ATS")  # Set the subtitle of the app
-jd = st.text_area("Paste the Job Description")  # Text area for job description input
-uploaded_file = st.file_uploader("Upload Your Resume", type=["pdf", "docx"], help="Please upload the PDF or Word document")  # File uploader for resume
+import html
+import os
 
-submit = st.button("Submit")  # Submit button
+import streamlit as st
+from dotenv import load_dotenv
 
-if submit:
-    if uploaded_file is not None:
-        if uploaded_file.type == "application/pdf":
-            text = input_pdf_text(uploaded_file)  # Extract text from the uploaded PDF
-        elif uploaded_file.type == "application/vnd.openxmlformats-officedocument.wordprocessingml.document":
-            text = input_docx_text(uploaded_file)  # Extract text from the uploaded DOCX
-        else:
-            st.error("Unsupported file type. Please upload a PDF or DOCX file.")  # Error message for unsupported file type
-            st.stop()
+from ats import rule_based_tips, score_resume
+from ats.extract import resume_text
 
-        prompt = input_prompt.format(text=text, jd=jd)  # Format the prompt with the extracted text and JD
-        response = get_gpt_response(prompt)  # Get the model's analysis
-        try:
-            formatted_response = format_response(response)  # Format the response
-            st.markdown(formatted_response)  # Display the formatted response
-        except (json.JSONDecodeError, KeyError):
-            st.error("The model returned an unexpected format. Raw reply shown below.")
-            st.code(response)
-    else:
-        st.error("Please upload a resume.")  # Error message for missing resume
+load_dotenv()
+st.set_page_config(page_title="Smart ATS", page_icon="📄", layout="wide")
+with open("style.css", encoding="utf-8") as f:
+    st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
+
+
+def ai_tips(result, jd: str) -> list[str] | None:
+    """Ask OpenAI for tips, grounded in the gaps the engine found. None if unavailable."""
+    key = os.getenv("OPENAI_API_KEY")
+    if not key:
+        return None
+    from openai import OpenAI
+
+    missing = ", ".join(f"{s.label} ({s.importance})" for s in result.missing) or "none"
+    prompt = (
+        "You help a job seeker improve a resume for one job ad. "
+        f"These skills from the job ad are missing from the resume: {missing}. "
+        "Give at most 5 short, specific tips. Never suggest claiming a skill the person "
+        "does not have: phrase each tip as 'if you have done X, say it like this'.\n\n"
+        f"Job ad:\n{jd[:4000]}"
+    )
+    try:
+        reply = OpenAI(api_key=key).chat.completions.create(
+            model=os.getenv("OPENAI_MODEL", "gpt-4o-mini"),
+            messages=[{"role": "user", "content": prompt}],
+            max_tokens=400, temperature=0.3,
+        )
+    except Exception as exc:  # network, quota or key problems: fall back to the rules
+        st.warning(f"AI tips unavailable ({type(exc).__name__}); showing rule-based tips instead.")
+        return None
+    lines = reply.choices[0].message.content.splitlines()
+    return [ln.lstrip("-*• ").strip() for ln in lines if ln.strip()]
+
+
+st.title("Smart ATS")
+st.caption("Keyword coverage of your resume against a job ad. Same input, same score, and every point is explained.")
+
+left, right = st.columns(2)
+with left:
+    jd = st.text_area("Job description", height=260, placeholder="Paste the job ad here")
+with right:
+    uploaded = st.file_uploader("Resume (PDF, DOCX or TXT)", type=["pdf", "docx", "txt"])
+    use_ai = st.checkbox("Also ask OpenAI for rewrite tips (sends the job ad and gap list to OpenAI)",
+                         disabled=not os.getenv("OPENAI_API_KEY"),
+                         help="Needs OPENAI_API_KEY in your .env file.")
+
+if st.button("Score my resume", type="primary"):
+    if not uploaded or not jd.strip():
+        st.error("Add both a job description and a resume.")
+        st.stop()
+    try:
+        text = resume_text(uploaded, uploaded.name)
+    except ValueError as exc:
+        st.error(str(exc))
+        st.stop()
+
+    result = score_resume(text, jd)
+    if result.score is None:
+        st.info("The job ad doesn't name any skill from the skills list, so there is nothing to score.")
+        st.stop()
+
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Keyword coverage", f"{result.score}%")
+    c2.metric("Required skills found", f"{result.required_matched} / {result.required_total}")
+    c3.metric("Nice-to-have found", f"{result.preferred_matched} / {result.preferred_total}")
+
+    found, missing = st.columns(2)
+    with found:
+        st.subheader("Found in your resume")
+        for s in result.matched:
+            st.markdown(f"- **{html.escape(s.label)}** ({s.importance}) — you wrote “{html.escape(s.resume_phrase)}”")
+    with missing:
+        st.subheader("Missing")
+        for s in result.missing:
+            st.markdown(f"- **{html.escape(s.label)}** ({s.importance}) — job ad says “{html.escape(s.jd_phrase)}”")
+
+    st.subheader("What to fix")
+    tips = (ai_tips(result, jd) if use_ai else None) or rule_based_tips(result)
+    for tip in tips:
+        st.markdown(f"- {tip}")
+
+    st.caption("This is keyword coverage against the skills in ats/skills.json, not how any real "
+               "applicant tracking system ranks candidates. Use it to spot gaps, not as a verdict.")

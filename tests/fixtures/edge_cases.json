@@ -1,0 +1,9 @@
+[
+  {"name": "no known skills in job ad", "jd": "We are looking for a friendly person to join us.", "resume": "Python, SQL"},
+  {"name": "empty resume", "jd": "Requirements\n- SQL\n- Power BI", "resume": ""},
+  {"name": "inline nice-to-have line", "jd": "Requirements\n- Excel\n- Python is a plus", "resume": "Python"},
+  {"name": "required beats preferred", "jd": "Nice to have\n- SQL\nRequirements\n- SQL and Excel", "resume": "SQL"},
+  {"name": "punctuation and plural variants", "jd": "Requirements\n- Power BI dashboards\n- SAP S/4HANA", "resume": "Built POWER-BI dashboard; SAP S/4HANA user"},
+  {"name": "no partial-word matches", "jd": "Requirements\n- SAP\n- Lean", "resume": "Sapphire project, clean data"},
+  {"name": "symbols in skill names", "jd": "Must have\n- S&OP\n- Google Ad Manager (GAM)", "resume": "Prepared S&OP decks and trafficked in GAM"}
+]

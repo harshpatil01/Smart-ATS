@@ -1,0 +1,27 @@
+ALEX MORGAN
+Operations & Data | Hamburg | alex.morgan@example.com
+Sample resume for a fictional person, written for this demo.
+
+SUMMARY
+Operations professional with two years in digital advertising. I keep campaigns on track and replace manual checks with small automations.
+
+EXPERIENCE
+Working Student, Digital Ad Operations – Example Media House, Hamburg (2024–2025)
+- Set up display and print campaigns for the sales team and checked creatives before launch
+- Ran daily pacing checks and raised delivery issues with account managers
+- Built Power Automate flows and SharePoint lists that created campaign tasks automatically
+- Prepared campaign reporting in Excel with pivot tables and shared it with stakeholders
+- Investigated discrepancies between booked and delivered impressions
+
+Data Analyst Intern – Example Analytics GmbH (2023–2024)
+- Cleaned and analysed customer data in Python (pandas)
+- Built a customer segmentation model with k-means clustering
+- Created a Power BI dashboard for weekly KPIs
+
+EDUCATION
+M.Sc. Supply Chain Management – Example University (2025)
+B.E. Electronics and Telecommunication (2020)
+
+SKILLS
+Excel, Power BI, Python, SQL, Power Automate, Power Apps, SharePoint, Microsoft 365
+Languages: English (fluent), German (B1)

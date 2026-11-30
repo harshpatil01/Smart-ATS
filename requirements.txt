@@ -1,5 +1,6 @@
-streamlit
+streamlit>=1.30
 openai>=1.0
 python-dotenv
 PyPDF2
 python-docx
+pytest
