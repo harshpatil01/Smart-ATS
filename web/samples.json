@@ -1,0 +1,31 @@
+{
+  "jobs": [
+    {
+      "id": "ad-operations-specialist",
+      "title": "Ad Operations Specialist (m/f/d) – Hamburg",
+      "text": "Ad Operations Specialist (m/f/d) – Hamburg\nSample job ad written for this demo. Not a real vacancy.\n\nAbout the role\nYou will set up, launch and monitor display, video and CTV campaigns for our sales team and make sure every campaign delivers on time and on budget.\n\nYour tasks\n- Ad trafficking and campaign setup in Google Ad Manager\n- Daily pacing checks and delivery monitoring, flagging underdelivery early\n- Creative QA and tracking tags (impression and click tracking)\n- Discrepancy checks between ad server and third-party reporting\n- Wrap reports at the end of each campaign for account managers\n- Keep our naming conventions consistent across all campaigns\n\nWhat you bring\n- 1-3 years in ad operations, media or a similar operations role\n- Solid Excel skills (pivot tables, lookups)\n- Understanding of ad KPIs such as impressions, CTR and viewability\n- Clear communication with stakeholders in sales and account management\n- Attention to detail and a structured way of troubleshooting\n- Fluent English\n\nNice to have\n- Experience with programmatic buying or DV360\n- SQL or Python for reporting\n- Power BI or another dashboard tool\n- Ideas for workflow automation (Power Automate or scripts)\n- German\n"
+    },
+    {
+      "id": "junior-supply-chain-analyst",
+      "title": "Junior Supply Chain Analyst (m/f/d)",
+      "text": "Junior Supply Chain Analyst (m/f/d)\nSample job ad written for this demo. Not a real vacancy.\n\nAbout the role\nJoin our planning team and turn supply chain data into decisions on stock, suppliers and service levels.\n\nYour tasks\n- Support demand forecasting and track forecast accuracy (MAPE)\n- Analyse inventory levels and calculate safety stock and reorder points\n- Monitor supplier performance and lead times\n- Build and maintain dashboards for OTIF and fill rate\n- Prepare data for the monthly S&OP meeting\n\nRequirements\n- Degree in supply chain management, logistics, industrial engineering or similar\n- Strong Excel (pivot tables, Power Query)\n- Experience with Power BI or Tableau\n- Working knowledge of SQL\n- Analytical mindset and attention to detail\n- Fluent English\n\nPreferred\n- SAP S/4HANA or another ERP system\n- Python for data analysis\n- Basic optimisation or linear programming\n- Lean or continuous improvement experience\n- German\n"
+    },
+    {
+      "id": "marketing-data-analyst",
+      "title": "Marketing Data Analyst",
+      "text": "Marketing Data Analyst\nSample job ad written for this demo. Not a real vacancy.\n\nResponsibilities\n- Own weekly performance reporting for paid media campaigns\n- Write SQL against our BigQuery warehouse\n- Build dashboards in Looker Studio\n- Run A/B testing analysis and explain results to stakeholders\n- Keep data quality high and document data pipelines\n\nRequirements\n- SQL and Python (pandas)\n- Experience with Google Analytics (GA4)\n- Good understanding of ad KPIs such as CPM, CPC and CPA\n- Statistics knowledge\n\nNice to have\n- dbt or other ETL tools\n- Machine learning basics\n- Experience with LLMs for automating reports\n"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "sample-resume-ad-ops",
+      "title": "ALEX MORGAN",
+      "text": "ALEX MORGAN\nOperations & Data | Hamburg | alex.morgan@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nOperations professional with two years in digital advertising. I keep campaigns on track and replace manual checks with small automations.\n\nEXPERIENCE\nWorking Student, Digital Ad Operations – Example Media House, Hamburg (2024–2025)\n- Set up display and print campaigns for the sales team and checked creatives before launch\n- Ran daily pacing checks and raised delivery issues with account managers\n- Built Power Automate flows and SharePoint lists that created campaign tasks automatically\n- Prepared campaign reporting in Excel with pivot tables and shared it with stakeholders\n- Investigated discrepancies between booked and delivered impressions\n\nData Analyst Intern – Example Analytics GmbH (2023–2024)\n- Cleaned and analysed customer data in Python (pandas)\n- Built a customer segmentation model with k-means clustering\n- Created a Power BI dashboard for weekly KPIs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\nB.E. Electronics and Telecommunication (2020)\n\nSKILLS\nExcel, Power BI, Python, SQL, Power Automate, Power Apps, SharePoint, Microsoft 365\nLanguages: English (fluent), German (B1)\n"
+    },
+    {
+      "id": "sample-resume-supply-chain",
+      "title": "SAM RIVERA",
+      "text": "SAM RIVERA\nSupply Chain Graduate | Berlin | sam.rivera@example.com\nSample resume for a fictional person, written for this demo.\n\nSUMMARY\nRecent supply chain graduate who likes turning planning data into clear decisions.\n\nEXPERIENCE\nSupply Chain Intern – Example Retail GmbH (2024)\n- Tracked supplier lead times and on-time delivery in Excel\n- Helped prepare demand forecasting inputs for the monthly planning meeting\n- Built a Tableau dashboard for inventory levels by warehouse\n\nPROJECTS\nInventory optimisation (university coursework)\n- Calculated safety stock and reorder points for 40 SKUs\n- Used linear programming in Python (PuLP) to minimise holding costs\n\nEDUCATION\nM.Sc. Supply Chain Management – Example University (2025)\n\nSKILLS\nExcel (pivot tables, Power Query), Tableau, Python, SAP S/4HANA (coursework)\nLanguages: English (fluent), German (C1)\n"
+    }
+  ]
+}

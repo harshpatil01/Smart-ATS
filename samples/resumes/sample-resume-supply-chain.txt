@@ -1,0 +1,24 @@
+SAM RIVERA
+Supply Chain Graduate | Berlin | sam.rivera@example.com
+Sample resume for a fictional person, written for this demo.
+
+SUMMARY
+Recent supply chain graduate who likes turning planning data into clear decisions.
+
+EXPERIENCE
+Supply Chain Intern – Example Retail GmbH (2024)
+- Tracked supplier lead times and on-time delivery in Excel
+- Helped prepare demand forecasting inputs for the monthly planning meeting
+- Built a Tableau dashboard for inventory levels by warehouse
+
+PROJECTS
+Inventory optimisation (university coursework)
+- Calculated safety stock and reorder points for 40 SKUs
+- Used linear programming in Python (PuLP) to minimise holding costs
+
+EDUCATION
+M.Sc. Supply Chain Management – Example University (2025)
+
+SKILLS
+Excel (pivot tables, Power Query), Tableau, Python, SAP S/4HANA (coursework)
+Languages: English (fluent), German (C1)

@@ -1,0 +1,28 @@
+Ad Operations Specialist (m/f/d) – Hamburg
+Sample job ad written for this demo. Not a real vacancy.
+
+About the role
+You will set up, launch and monitor display, video and CTV campaigns for our sales team and make sure every campaign delivers on time and on budget.
+
+Your tasks
+- Ad trafficking and campaign setup in Google Ad Manager
+- Daily pacing checks and delivery monitoring, flagging underdelivery early
+- Creative QA and tracking tags (impression and click tracking)
+- Discrepancy checks between ad server and third-party reporting
+- Wrap reports at the end of each campaign for account managers
+- Keep our naming conventions consistent across all campaigns
+
+What you bring
+- 1-3 years in ad operations, media or a similar operations role
+- Solid Excel skills (pivot tables, lookups)
+- Understanding of ad KPIs such as impressions, CTR and viewability
+- Clear communication with stakeholders in sales and account management
+- Attention to detail and a structured way of troubleshooting
+- Fluent English
+
+Nice to have
+- Experience with programmatic buying or DV360
+- SQL or Python for reporting
+- Power BI or another dashboard tool
+- Ideas for workflow automation (Power Automate or scripts)
+- German

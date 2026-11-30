@@ -1,0 +1,27 @@
+Junior Supply Chain Analyst (m/f/d)
+Sample job ad written for this demo. Not a real vacancy.
+
+About the role
+Join our planning team and turn supply chain data into decisions on stock, suppliers and service levels.
+
+Your tasks
+- Support demand forecasting and track forecast accuracy (MAPE)
+- Analyse inventory levels and calculate safety stock and reorder points
+- Monitor supplier performance and lead times
+- Build and maintain dashboards for OTIF and fill rate
+- Prepare data for the monthly S&OP meeting
+
+Requirements
+- Degree in supply chain management, logistics, industrial engineering or similar
+- Strong Excel (pivot tables, Power Query)
+- Experience with Power BI or Tableau
+- Working knowledge of SQL
+- Analytical mindset and attention to detail
+- Fluent English
+
+Preferred
+- SAP S/4HANA or another ERP system
+- Python for data analysis
+- Basic optimisation or linear programming
+- Lean or continuous improvement experience
+- German
