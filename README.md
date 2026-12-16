@@ -2,7 +2,7 @@
 
 **See how well your resume covers the skills a job ad asks for, and see exactly why.**
 
-[Live app](https://smart-ats-checker.lovable.app) · [How scoring works](#how-it-works) · Personal project · MIT
+[Live app](https://smart-ats-resume-keyword-matcher.lovable.app) · [How scoring works](#how-it-works) · Personal project · MIT
 
 ![Smart ATS: the sample resume with matched skills highlighted and missing ones noted in the margin](docs/screenshot.png)
 
@@ -22,7 +22,7 @@ When you apply for jobs, you're told to "tailor your resume to the job ad" witho
 
 | | Web app (Lovable) | Local app (Streamlit) |
 |---|---|---|
-| Where | [smart-ats-checker.lovable.app](https://smart-ats-checker.lovable.app) | `streamlit run application_ats.py` |
+| Where | [smart-ats-resume-keyword-matcher.lovable.app](https://smart-ats-resume-keyword-matcher.lovable.app) | `streamlit run application_ats.py` |
 | Resume privacy | Scored in your browser; nothing is uploaded unless you ask for AI tips | Runs on your machine |
 | AI tips | Lovable AI (Gemini Flash-Lite), 3 requests per visitor per day and 60 per day in total, enforced on the server; falls back to the rule-based tips | Optional, with your own OpenAI key |
 
