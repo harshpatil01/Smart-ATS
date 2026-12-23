@@ -1,5 +1,7 @@
 # Smart ATS
 
+**Resume Keyword Matching**
+
 **See how well your resume covers the skills a job ad asks for, and see exactly why.**
 
 [Live app](https://smart-ats-resume-keyword-matcher.lovable.app) · [How scoring works](#how-it-works) · Personal project · MIT
